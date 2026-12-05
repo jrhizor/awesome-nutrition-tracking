@@ -40,6 +40,7 @@ Free and paid nutrition trackers.
 - [MacroCodex](https://macrocodex.app/) - Completely free, ad-free alternative to MacroFactor for Android and web, combining a state-space neural network for adaptive TDEE tracking with diet coaching and automatic calorie and macro targets based on intake and weight trends.
 - [MacroFactor](https://macrofactorapp.com/) - Adaptive mobile app for nutrition tracking.
 - [MacroScout](https://health.dailyappslab.com/macroscout/) - Calorie and macro tracker for iPhone and Android with AI photo logging and a restaurant menu scanner that ranks dishes by what you have left today.
+- [Marrow](https://marrowhealthapp.com/) - Free calorie and macro tracker for iPhone and Android with AI photo logging, barcode scanning, Apple Health sync and data export.
 - [meals.chat](https://meals.chat/) - Take photos to track meals over Telegram.
 - [MealThinker](https://mealthinker.com) - AI meal planner that remembers your preferences, dietary needs, and kitchen inventory to suggest personalized meals.
 - [Mealyno](https://www.mealyno.com/en) - AI meal planner and calorie tracker: 7-day meal plans for your calorie target, photo and barcode logging, and free TDEE, BMR, macro and protein calculators with no signup. English and Ukrainian.
