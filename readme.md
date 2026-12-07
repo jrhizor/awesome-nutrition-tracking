@@ -119,6 +119,7 @@ Databases and apis that contain nutrition information.
 - [Verateca](https://verateca.com/) - Supplement label database read down to the substance: more than 160,000 label records from official sources mapped to a periodic table of supplements, with daily totals compared with official upper limits by country, each with its source. Free to search; MCP server for AI assistants.
 - [StackBiomed](https://stackbiomed.com/) - Free, no-login supplement stack auditor and CC BY 4.0 open dataset built on 121,959 active NIH DSLD v9.4.0 labels, 16 statutory adult NIH Upper Limits, 8 PubMed-verified drug-nutrient pathways (`93` abstracts), and a zero-dependency local MCP server.
 - [FoodFacets](https://foodfacets.com/) - Free, no-login lookup of 10,384 foods from USDA FoodData Central (SR Legacy, Foundation) and the Taiwan FDA food composition database, in English and Traditional Chinese. Per-100 g and per-serving values, nutrient rankings by food group, and printable low-potassium and purine lists.
+- [SupplementChecker](https://supplementchecker.co/) - Look up a supplement brand and see which of its products are in the public certification registries (NSF Certified for Sport, NSF/ANSI 173, USP Verified, Informed Sport, Informed Choice), with FDA recalls, FDA warning letters and California Prop 65 notices under the brand's name. Every entry links to the source record. Free, no login.
 
 ## Defunct
 
