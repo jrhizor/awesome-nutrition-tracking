@@ -118,6 +118,7 @@ Databases and apis that contain nutrition information.
 - [Mealary](https://www.mealary.com/) - Recipe nutrition analysis and FDA Nutrition Facts panels from more than 7,800 USDA FoodData Central foods, with a JSON API and MCP server for AI agents.
 - [Verateca](https://verateca.com/) - Supplement label database read down to the substance: more than 160,000 label records from official sources mapped to a periodic table of supplements, with daily totals compared with official upper limits by country, each with its source. Free to search; MCP server for AI assistants.
 - [StackBiomed](https://stackbiomed.com/) - Free, no-login supplement stack auditor and CC BY 4.0 open dataset built on 121,959 active NIH DSLD v9.4.0 labels, 16 statutory adult NIH Upper Limits, 8 PubMed-verified drug-nutrient pathways (`93` abstracts), and a zero-dependency local MCP server.
+- [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) - Library of data providers for AI agents, including the [USDA FoodData Central API](https://alexandria.firecrawl.dev/providers/fdc-nal-usda-gov) for nutrition lookups, available through one Firecrawl API key.
 - [FoodFacets](https://foodfacets.com/) - Free, no-login lookup of 10,384 foods from USDA FoodData Central (SR Legacy, Foundation) and the Taiwan FDA food composition database, in English and Traditional Chinese. Per-100 g and per-serving values, nutrient rankings by food group, and printable low-potassium and purine lists.
 
 ## Defunct
