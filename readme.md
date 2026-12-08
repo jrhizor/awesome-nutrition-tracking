@@ -40,6 +40,7 @@ Free and paid nutrition trackers.
 - [MacroCodex](https://macrocodex.app/) - Completely free, ad-free alternative to MacroFactor for Android and web, combining a state-space neural network for adaptive TDEE tracking with diet coaching and automatic calorie and macro targets based on intake and weight trends.
 - [MacroFactor](https://macrofactorapp.com/) - Adaptive mobile app for nutrition tracking.
 - [MacroScout](https://health.dailyappslab.com/macroscout/) - Calorie and macro tracker for iPhone and Android with AI photo logging and a restaurant menu scanner that ranks dishes by what you have left today.
+- [Marrow](https://marrowhealthapp.com/) - Free calorie and macro tracker for iPhone and Android with AI photo logging, barcode scanning, Apple Health sync and data export.
 - [meals.chat](https://meals.chat/) - Take photos to track meals over Telegram.
 - [MealThinker](https://mealthinker.com) - AI meal planner that remembers your preferences, dietary needs, and kitchen inventory to suggest personalized meals.
 - [Mealyno](https://www.mealyno.com/en) - AI meal planner and calorie tracker: 7-day meal plans for your calorie target, photo and barcode logging, and free TDEE, BMR, macro and protein calculators with no signup. English and Ukrainian.
@@ -53,6 +54,7 @@ Free and paid nutrition trackers.
 - [NutritionX](https://www.nutritionix.com/app) - Nutrition tracking mobile app.
 - [Olivka](https://olivka.app/) - Calorie and macro tracking over WhatsApp, Messenger, Telegram, and Instagram from a photo, voice note, or text. English and Polish.
 - [Oneizar](https://oneizar.com) - Free macro calculator for fat loss, muscle gain, and body recomposition; AI builds meals hitting your macro targets from your own food database.
+- [Online TDEE Calculator](https://onlinetdeecalculator.com/) - Free client-side TDEE, weight goal timeline, and 5-formula BMR comparison calculator with no signup.
 - [Radish](https://nutri-track.fr/en/) - Free calorie counter for Android and iOS with optional paid extras, no account and no ads. Foods taken from a public composition table show which one (Ciqual, USDA FoodData Central and other national tables); computes the Nutri-Score; barcode lookup through Open Food Facts. 7 languages.
 - [RecipeTool](https://recipetool.net/) - Free recipe nutrition calculator: add ingredients and get calories, protein, carbs, fat, fiber and sodium per serving from USDA FoodData Central, with no signup.
 - [Remembite](https://remembite.com/) - Free food log that Claude or ChatGPT writes to over MCP: your AI works out grams and macros, Remembite saves the meal and asks you first when the numbers do not add up.
@@ -117,6 +119,7 @@ Databases and apis that contain nutrition information.
 - [Verateca](https://verateca.com/) - Supplement label database read down to the substance: more than 160,000 label records from official sources mapped to a periodic table of supplements, with daily totals compared with official upper limits by country, each with its source. Free to search; MCP server for AI assistants.
 - [StackBiomed](https://stackbiomed.com/) - Free, no-login supplement stack auditor and CC BY 4.0 open dataset built on 121,959 active NIH DSLD v9.4.0 labels, 16 statutory adult NIH Upper Limits, 8 PubMed-verified drug-nutrient pathways (`93` abstracts), and a zero-dependency local MCP server.
 - [Firecrawl Alexandria](https://alexandria.firecrawl.dev/) - Library of data providers for AI agents, including the [USDA FoodData Central API](https://alexandria.firecrawl.dev/providers/fdc-nal-usda-gov) for nutrition lookups, available through one Firecrawl API key.
+- [FoodFacets](https://foodfacets.com/) - Free, no-login lookup of 10,384 foods from USDA FoodData Central (SR Legacy, Foundation) and the Taiwan FDA food composition database, in English and Traditional Chinese. Per-100 g and per-serving values, nutrient rankings by food group, and printable low-potassium and purine lists.
 
 ## Defunct
 
