@@ -71,6 +71,7 @@ Free and paid nutrition trackers.
 - [Ultre](https://ultre.ai/) - Health tracking mobile app.
 - [Veganify](https://veganify.app/) - Barcode scanner that checks whether products are vegan by analyzing ingredients.
 - [WIMSTA](https://wimsta.com/) - Free, ad-free food diary that works without an account, with body-fat, BMR and TDEE calculators that show the range across published formulas.
+- [Miam ou Beurk](https://miamoubeurk.fr/) - Free French web food scanner, no account needed: look up a product by barcode or name to see its score, Nutri-Score, NOVA group, ingredients and additives, using Open Food Facts data.
 
 
 ## Open Source Tools
