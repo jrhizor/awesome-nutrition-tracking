@@ -79,6 +79,7 @@ Free and paid nutrition trackers.
 
 Libraries, tools, and open source apps for nutrition tracking.
 
+- [Health Vietnam](https://healthvietnam.com/en/tools) - 16 free, browser-private nutrition and clinical calculators (WHO Asia-Pacific BMI/BMR/TDEE, GLP-1 & fitness protein targets, waist-to-height ratio, daily macro & fiber split, hydration & sleep cycles, MET exercise calories) with an open 15-language reference directory and zero-auth Remote MCP for Claude and ChatGPT.
 - [OpenFoodFacts App](https://github.com/openfoodfacts/smooth-app) - Flutter mobile food database with barcode scanning, vegan/vegetarian/palm oil-free labels, and Nutri-Score ratings.
 - [wger](https://github.com/wger-project/wger) - Django nutrition and weight tracker.
 - [kcal](https://github.com/kcal-app/kcal) - PHP food journal.
