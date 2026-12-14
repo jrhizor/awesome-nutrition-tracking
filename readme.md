@@ -126,6 +126,7 @@ Databases and apis that contain nutrition information.
 - [FoodFacets](https://foodfacets.com/) - Free, no-login lookup of 10,384 foods from USDA FoodData Central (SR Legacy, Foundation) and the Taiwan FDA food composition database, in English and Traditional Chinese. Per-100 g and per-serving values, nutrient rankings by food group, and printable low-potassium and purine lists.
 - [SupplementChecker](https://supplementchecker.co/) - Look up a supplement brand and see which of its products are in the public certification registries (NSF Certified for Sport, NSF/ANSI 173, USP Verified, Informed Sport, Informed Choice), with FDA recalls, FDA warning letters and California Prop 65 notices under the brand's name. Every entry links to the source record. Free, no login.
 - [cv.cm Food Calorie Chart](https://cv.cm/en/calories/) - Calories, protein, fat and carbs per 100 g for 192 common foods, from USDA FoodData Central. Each food has its own page with full nutrition facts, the calories in a typical serving and a gram calculator. Free, no login, in nine languages.
+- [CaffeineIQ](https://getcaffeineiq.com/) - Free caffeine database of about 10,000 coffees, energy drinks, sodas, teas, foods and supplements, each figure from the brand, USDA FoodData Central or DailyMed, with a free no-key MCP server for AI assistants and the latest time to have caffeine before bed.
 
 ## Defunct
 
