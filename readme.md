@@ -24,6 +24,7 @@ Free and paid nutrition trackers.
 - [CareClinic](https://careclinic.io/nutrition-tracker/) - Mobile app for meal, nutrition, symptom, and mood tracking.
 - [Cronometer](https://cronometer.com/) - Food and activity tracker mobile app.
 - [Cronometer](https://cronometer.com/) - Mobile app for calorie and exercise tracking.
+- [cv.cm Macro Calculator](https://cv.cm/en/macro/) - Free web calculator that turns a daily calorie target into grams of protein, fat and carbs for losing, keeping or gaining weight, with balanced, high-protein or low-carb splits and protein per kg of body weight. No signup; the numbers stay in the browser.
 - [Daily Dozen](https://nutritionfacts.org/daily-dozen/) - Plant-based food group tracker based on Dr. Greger's daily nutrition recommendations.
 - [Daily Meal Tracker](https://cygnusx.com/daily-meal-planner/) - iPhone and Android meal logger with photo, voice and text entry, estimated calories and nutrients, and saved foods. Includes 14 days of access, then requires a monthly subscription.
 - [Dayhack](https://dayhack.app/) - Free journal for meals, workouts, sleep and urges, with no account. On Android, calories and macros per 100 g from the Ciqual table (offline) and barcode lookup through Open Food Facts.
