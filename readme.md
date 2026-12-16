@@ -25,6 +25,7 @@ Free and paid nutrition trackers.
 - [Cronometer](https://cronometer.com/) - Food and activity tracker mobile app.
 - [Cronometer](https://cronometer.com/) - Mobile app for calorie and exercise tracking.
 - [Daily Dozen](https://nutritionfacts.org/daily-dozen/) - Plant-based food group tracker based on Dr. Greger's daily nutrition recommendations.
+- [Daily Meal Tracker](https://cygnusx.com/daily-meal-planner/) - iPhone and Android meal logger with photo, voice and text entry, estimated calories and nutrients, and saved foods. Includes 14 days of access, then requires a monthly subscription.
 - [Dayhack](https://dayhack.app/) - Free journal for meals, workouts, sleep and urges, with no account. On Android, calories and macros per 100 g from the Ciqual table (offline) and barcode lookup through Open Food Facts.
 - [DishRay AI Recipe Calorie Calculator](https://dishray.app/tools/recipe-calorie-calculator) - Free web calculator for homemade recipes: add ingredient amounts (g, oz or ml) or label values, set servings, and get calories, protein, carbs and fat for the whole recipe and each serving. No account needed.
 - [Dutch Bros Calorie Calculator](https://dutchbroscaloriecalculators.com/) - Free web calculator for the full Dutch Bros menu: calories, sugar, caffeine, protein, carbs and fat for 305 drinks by size, from the official Oct 30, 2026 nutrition guide. No account needed.
