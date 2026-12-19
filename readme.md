@@ -18,6 +18,7 @@ Free and paid nutrition trackers.
 
 - [Ampsu](https://ampsu.eu/) - Food diary with European barcode scanning and calorie targets that adjust from logged intake and weight trends.
 - [BetterMenu](https://bettermenu.live/) - Recipe nutrition analysis and FDA Nutrition Facts labels for food businesses, built on USDA FoodData Central with the math shown for every value. Connects to Claude and ChatGPT over MCP, so you can build recipes and labels from a chat.
+- [Body Fat Studio Calorie Deficit Calculator](https://bodyfatstudio.com/calorie-deficit-calculator) - Free web calculator that compares daily calorie changes and shows how a falling energy requirement slows weight change over time. The same site has body fat, goal-date and body recomposition calculators and publishes its equations and sources. No account or payment.
 - [CalDesk AI](https://caldeskai.com/) - AI-powered calorie and macro tracker with photo-based food logging and a free TDEE/macro calculator.
 - [CalorieCodex](https://caloriecodex.macrocodex.app/) - Completely free, ad-free Android calorie and macro tracker with AI photo, voice, and chat logging, barcode and nutrition-label scanning, and bring-your-own-key (BYOK) AI integration.
 - [Calory](https://calory.app/) - Simple mobile app for calorie tracking.
