@@ -16,6 +16,7 @@ If you think link should be added, please create an issue or add a 👍 to an ex
 
 Free and paid nutrition trackers.
 
+- [AI Calorie Counter](https://aicaloriecounter.app/) - Type any meal in plain English to count calories and macros. Free, private and no signup required.
 - [Ampsu](https://ampsu.eu/) - Food diary with European barcode scanning and calorie targets that adjust from logged intake and weight trends.
 - [BetterMenu](https://bettermenu.live/) - Recipe nutrition analysis and FDA Nutrition Facts labels for food businesses, built on USDA FoodData Central with the math shown for every value. Connects to Claude and ChatGPT over MCP, so you can build recipes and labels from a chat.
 - [CalDesk AI](https://caldeskai.com/) - AI-powered calorie and macro tracker with photo-based food logging and a free TDEE/macro calculator.
