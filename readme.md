@@ -130,6 +130,7 @@ Databases and apis that contain nutrition information.
 - [SupplementChecker](https://supplementchecker.co/) - Look up a supplement brand and see which of its products are in the public certification registries (NSF Certified for Sport, NSF/ANSI 173, USP Verified, Informed Sport, Informed Choice), with FDA recalls, FDA warning letters and California Prop 65 notices under the brand's name. Every entry links to the source record. Free, no login.
 - [cv.cm Food Calorie Chart](https://cv.cm/en/calories/) - Calories, protein, fat and carbs per 100 g for 192 common foods, from USDA FoodData Central. Each food has its own page with full nutrition facts, the calories in a typical serving and a gram calculator. Free, no login, in nine languages.
 - [CaffeineIQ](https://getcaffeineiq.com/) - Free caffeine database of about 10,000 coffees, energy drinks, sodas, teas, foods and supplements, each figure from the brand, USDA FoodData Central or DailyMed, with a free no-key MCP server for AI assistants and the latest time to have caffeine before bed.
+- [LoadedMath](https://www.loadedmath.com/) - Free loaded tea caffeine and cost calculators built on brand label data for 21 brands and 82 flavors, with 30 DIY recipes. No account needed.
 
 ## Defunct
 
