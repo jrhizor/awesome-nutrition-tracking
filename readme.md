@@ -54,6 +54,7 @@ Free and paid nutrition trackers.
 - [NOMS](https://nomsbot.com/) - Telegram bot and mini app that logs meals from a photo, voice note, or text description; tracks calories, macros, and fiber in 13 languages.
 - [Noom](https://www.noom.com/) - Expensive, CBT-based nutrition and health mobile app.
 - [Nutilz Calorie Deficit Calculator](https://nutilz.com/calorie-deficit-calculator) - Free web calculator for daily calorie deficit/surplus based on TDEE, goal weight, and activity level. No signup required.
+- [NutriLabelOrbit](https://nutrilabelorbit.runlocaltools.com/) - Free browser-based FDA Nutrition Facts label generator with 21 CFR 101.9 rounding and %DV in vertical, tabular and linear formats, plus a recipe nutrition calculator. No signup; inputs stay in the browser; optional paid Pro tier.
 - [NutriScan](https://nutriscan.app) - AI calorie and macro tracker mobile app that logs meals from a photo, voice note or typed text and gives each an A to E meal grade.
 - [NutritionX](https://www.nutritionix.com/app) - Nutrition tracking mobile app.
 - [Olivka](https://olivka.app/) - Calorie and macro tracking over WhatsApp, Messenger, Telegram, and Instagram from a photo, voice note, or text. English and Polish.
