@@ -16,8 +16,10 @@ If you think link should be added, please create an issue or add a 👍 to an ex
 
 Free and paid nutrition trackers.
 
+- [AI Calorie Counter](https://aicaloriecounter.app/) - Type any meal in plain English to count calories and macros. Free, private and no signup required.
 - [Ampsu](https://ampsu.eu/) - Food diary with European barcode scanning and calorie targets that adjust from logged intake and weight trends.
 - [BetterMenu](https://bettermenu.live/) - Recipe nutrition analysis and FDA Nutrition Facts labels for food businesses, built on USDA FoodData Central with the math shown for every value. Connects to Claude and ChatGPT over MCP, so you can build recipes and labels from a chat.
+- [Body Fat Studio Calorie Deficit Calculator](https://bodyfatstudio.com/calorie-deficit-calculator) - Free web calculator that compares daily calorie changes and shows how a falling energy requirement slows weight change over time. The same site has body fat, goal-date and body recomposition calculators and publishes its equations and sources. No account or payment.
 - [CalDesk AI](https://caldeskai.com/) - AI-powered calorie and macro tracker with photo-based food logging and a free TDEE/macro calculator.
 - [CalorieCodex](https://caloriecodex.macrocodex.app/) - Completely free, ad-free Android calorie and macro tracker with AI photo, voice, and chat logging, barcode and nutrition-label scanning, and bring-your-own-key (BYOK) AI integration.
 - [Calory](https://calory.app/) - Simple mobile app for calorie tracking.
@@ -30,10 +32,12 @@ Free and paid nutrition trackers.
 - [Dayhack](https://dayhack.app/) - Free journal for meals, workouts, sleep and urges, with no account. On Android, calories and macros per 100 g from the Ciqual table (offline) and barcode lookup through Open Food Facts.
 - [DishRay AI Recipe Calorie Calculator](https://dishray.app/tools/recipe-calorie-calculator) - Free web calculator for homemade recipes: add ingredient amounts (g, oz or ml) or label values, set servings, and get calories, protein, carbs and fat for the whole recipe and each serving. No account needed.
 - [Dutch Bros Calorie Calculator](https://dutchbroscaloriecalculators.com/) - Free web calculator for the full Dutch Bros menu: calories, sugar, caffeine, protein, carbs and fat for 305 drinks by size, from the official Oct 30, 2026 nutrition guide. No account needed.
+- [Fastwise](https://zhukovskyi.space/apps/fastwise/) - Intermittent fasting timer for Android with 14:10 and 16:8 plans, a lock-screen live timer, help when hunger hits, water and weight logs, and editable fasting history. Free with optional Pro, no account and no ads.
 - [FatSecret](https://apps.apple.com/us/app/calorie-counter-by-fatsecret/id347184248) - Calorie tracker mobile app.
 - [FitFoodie](https://fitfoodie.cressu.com/) - AI calorie tracker for iPhone and Android that turns a photo, barcode or text description into calories and macros, with weight tracking. Free with Premium.
 - [FitNomoBot](https://t.me/Fitnomobot) - Free calorie tracker over Telegram and MAX that also estimates 26 micronutrients, scans barcodes, and credits logged workouts back to the daily budget.
 - [Foodvisor](https://www.foodvisor.io/en/) - Nutrition tracking mobile app.
+- [Free BMI Calculator](https://free-bmi-calculator.web-free.site/) - Free browser-based BMI calculator for adults (metric or imperial) and for children and adolescents aged 0-19 with WHO BMI-for-age z-scores and percentiles, plus optional BMR and TDEE estimates. No sign-up.
 - [Forks Over Knives Meal Planner](https://www.forksoverknives.com/meal-planner/) - Whole-food, plant-based meal planning with recipes, grocery lists, and nutritional information.
 - [GLP-1 Companion](https://apps.apple.com/us/app/glp-1-companion-shot-tracker/id6791031500) - iPhone log for people on GLP-1 medication: protein and fiber without calorie counting, plus weekly shots, side effects and weight. Free to start, no account.
 - [Gluten](https://gluten.ai/) - Free family meal planner for tables with several food restrictions at once (celiac, AIP, allergies, pregnancy, toddlers): one dinner a night, a swap per person, and every ingredient checked against each person. iPhone, Android and web.
@@ -54,17 +58,20 @@ Free and paid nutrition trackers.
 - [NOMS](https://nomsbot.com/) - Telegram bot and mini app that logs meals from a photo, voice note, or text description; tracks calories, macros, and fiber in 13 languages.
 - [Noom](https://www.noom.com/) - Expensive, CBT-based nutrition and health mobile app.
 - [Nutilz Calorie Deficit Calculator](https://nutilz.com/calorie-deficit-calculator) - Free web calculator for daily calorie deficit/surplus based on TDEE, goal weight, and activity level. No signup required.
+- [NutriLabelOrbit](https://nutrilabelorbit.runlocaltools.com/) - Free browser-based FDA Nutrition Facts label generator with 21 CFR 101.9 rounding and %DV in vertical, tabular and linear formats, plus a recipe nutrition calculator. No signup; inputs stay in the browser; optional paid Pro tier.
 - [NutriScan](https://nutriscan.app) - AI calorie and macro tracker mobile app that logs meals from a photo, voice note or typed text and gives each an A to E meal grade.
 - [NutritionX](https://www.nutritionix.com/app) - Nutrition tracking mobile app.
 - [Olivka](https://olivka.app/) - Calorie and macro tracking over WhatsApp, Messenger, Telegram, and Instagram from a photo, voice note, or text. English and Polish.
 - [Oneizar](https://oneizar.com) - Free macro calculator for fat loss, muscle gain, and body recomposition; AI builds meals hitting your macro targets from your own food database.
 - [Online TDEE Calculator](https://onlinetdeecalculator.com/) - Free client-side TDEE, weight goal timeline, and 5-formula BMR comparison calculator with no signup.
+- [PepVault](https://pepvault.app/) - iPhone app for people on peptide or GLP-1 protocols: weight, bloodwork, food and training sit next to the protocol. Free to try.
 - [Radish](https://nutri-track.fr/en/) - Free calorie counter for Android and iOS with optional paid extras, no account and no ads. Foods taken from a public composition table show which one (Ciqual, USDA FoodData Central and other national tables); computes the Nutri-Score; barcode lookup through Open Food Facts. 7 languages.
 - [RecipeTool](https://recipetool.net/) - Free recipe nutrition calculator: add ingredients and get calories, protein, carbs, fat, fiber and sodium per serving from USDA FoodData Central, with no signup.
 - [Remembite](https://remembite.com/) - Free food log that Claude or ChatGPT writes to over MCP: your AI works out grams and macros, Remembite saves the meal and asks you first when the numbers do not add up.
 - [Reset.com](https://www.reset.com/) - Makes intermittent fasting easy.
 - [Rex](https://www.rex.fit/) - Calorie and exercise tracking over WhatsApp.
 - [SavorAI](https://savorai.org/) - Full-featured calorie tracking mobile app with AI emphasis (photo, voice, or text logging) that tracks detailed nutrients with high accuracy.
+- [ScanMyMeals](https://scanmymeals.com/) - Web app that turns a meal photo into a list of foods you check before logging, with values from the Swiss and USDA food databases, and tracks calories, macros, vitamins and minerals. Six languages. Paid, with a 14-day trial.
 - [SnackFolio](https://www.snackfolio.com/) - Simple calorie and macro tracker with offline support.
 - [SnapCalorie](https://www.snapcalorie.com/) - Photo-based nutrition mobile app.
 - [Symbiote](https://symbiote.macrocodex.app/) - Completely free, ad-free Android alternative to MacroFactor Workouts with fully programmable routines, LiftLang scripting, Smart Progression for weight and rep recommendations, and offline workout logging.
@@ -74,6 +81,7 @@ Free and paid nutrition trackers.
 - [Tract](https://tract.health) - AI gut-health coach with food, symptom, and bowel-movement tracking for IBD, IBS, and elimination diets.
 - [Ultre](https://ultre.ai/) - Health tracking mobile app.
 - [Veganify](https://veganify.app/) - Barcode scanner that checks whether products are vegan by analyzing ingredients.
+- [Water Intake Calculator](https://z-ax.com/water/water-intake-calculator/) - Free web calculator for daily water needs from body weight, exercise, climate, pregnancy or breastfeeding, with an hour by hour drinking schedule and a comparison with EFSA and US National Academies figures.
 - [WIMSTA](https://wimsta.com/) - Free, ad-free food diary that works without an account, with body-fat, BMR and TDEE calculators that show the range across published formulas.
 - [Miam ou Beurk](https://miamoubeurk.fr/) - Free French web food scanner, no account needed: look up a product by barcode or name to see its score, Nutri-Score, NOVA group, ingredients and additives, using Open Food Facts data.
 
@@ -131,6 +139,8 @@ Databases and apis that contain nutrition information.
 - [cv.cm Food Calorie Chart](https://cv.cm/en/calories/) - Calories, protein, fat and carbs per 100 g for 192 common foods, from USDA FoodData Central. Each food has its own page with full nutrition facts, the calories in a typical serving and a gram calculator. Free, no login, in nine languages.
 - [CaffeineIQ](https://getcaffeineiq.com/) - Free caffeine database of about 10,000 coffees, energy drinks, sodas, teas, foods and supplements, each figure from the brand, USDA FoodData Central or DailyMed, with a free no-key MCP server for AI assistants and the latest time to have caffeine before bed.
 - [LoadedMath](https://www.loadedmath.com/) - Free loaded tea caffeine and cost calculators built on brand label data for 21 brands and 82 flavors, with 30 DIY recipes. No account needed.
+- [Katori Indian Food Dataset](https://getkatori.com/data) - Calories, protein, carbs and fat for 63 Indian dishes in 128 rows (home, restaurant and dhaba versions), each from a stated recipe in grams with its USDA FoodData Central record IDs. CSV, CC BY 4.0, free download with no login.
+- [Coffee-to-Matcha 21-Day Caffeine Taper & Reference Dataset](https://github.com/carrabre/coffee-to-matcha-21-day-taper) - Free CC BY 4.0 beverage caffeine reference CSV sourced from USDA FoodData Central, Japan MEXT, and MAFF, paired with a printable 21-day step-down tracker PDF and a no-login [interactive switch planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) with `.ics` export.
 
 ## Defunct
 
