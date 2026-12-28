@@ -16,6 +16,7 @@ If you think link should be added, please create an issue or add a 👍 to an ex
 
 Free and paid nutrition trackers.
 
+- [AI Calorie Counter](https://aicaloriecounter.app/) - Type any meal in plain English to count calories and macros. Free, private and no signup required.
 - [Ampsu](https://ampsu.eu/) - Food diary with European barcode scanning and calorie targets that adjust from logged intake and weight trends.
 - [BetterMenu](https://bettermenu.live/) - Recipe nutrition analysis and FDA Nutrition Facts labels for food businesses, built on USDA FoodData Central with the math shown for every value. Connects to Claude and ChatGPT over MCP, so you can build recipes and labels from a chat.
 - [Body Fat Studio Calorie Deficit Calculator](https://bodyfatstudio.com/calorie-deficit-calculator) - Free web calculator that compares daily calorie changes and shows how a falling energy requirement slows weight change over time. The same site has body fat, goal-date and body recomposition calculators and publishes its equations and sources. No account or payment.
