@@ -141,6 +141,7 @@ Databases and apis that contain nutrition information.
 - [LoadedMath](https://www.loadedmath.com/) - Free loaded tea caffeine and cost calculators built on brand label data for 21 brands and 82 flavors, with 30 DIY recipes. No account needed.
 - [Katori Indian Food Dataset](https://getkatori.com/data) - Calories, protein, carbs and fat for 63 Indian dishes in 128 rows (home, restaurant and dhaba versions), each from a stated recipe in grams with its USDA FoodData Central record IDs. CSV, CC BY 4.0, free download with no login.
 - [Coffee-to-Matcha 21-Day Caffeine Taper & Reference Dataset](https://github.com/carrabre/coffee-to-matcha-21-day-taper) - Free CC BY 4.0 beverage caffeine reference CSV sourced from USDA FoodData Central, Japan MEXT, and MAFF, paired with a printable 21-day step-down tracker PDF and a no-login [interactive switch planner](https://www.prefecturestea.com/coffee-to-matcha-switch-planner) with `.ics` export.
+- [MealPrepFinder True Cost Dataset](https://mealprepfinder.com/price-index/true-cost/) - Free CC BY 4.0 US meal delivery and meal planning database covering 655 services (593 prepared meal brands, meal kits, local kitchens, and personal chefs plus 62 meal planning apps), with verified all-in per-meal pricing (shipping and mandatory fees included) for 54 brands, dietary filters, JSON/CSV feeds on [GitHub](https://github.com/TommyTurboTech/mealprepfinder-open-data), and a no-key MCP server.
 
 ## Defunct
 
