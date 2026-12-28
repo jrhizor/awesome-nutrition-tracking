@@ -65,6 +65,7 @@ Free and paid nutrition trackers.
 - [Reset.com](https://www.reset.com/) - Makes intermittent fasting easy.
 - [Rex](https://www.rex.fit/) - Calorie and exercise tracking over WhatsApp.
 - [SavorAI](https://savorai.org/) - Full-featured calorie tracking mobile app with AI emphasis (photo, voice, or text logging) that tracks detailed nutrients with high accuracy.
+- [ScanMyMeals](https://scanmymeals.com/) - Web app that turns a meal photo into a list of foods you check before logging, with values from the Swiss and USDA food databases, and tracks calories, macros, vitamins and minerals. Six languages. Paid, with a 14-day trial.
 - [SnackFolio](https://www.snackfolio.com/) - Simple calorie and macro tracker with offline support.
 - [SnapCalorie](https://www.snapcalorie.com/) - Photo-based nutrition mobile app.
 - [Symbiote](https://symbiote.macrocodex.app/) - Completely free, ad-free Android alternative to MacroFactor Workouts with fully programmable routines, LiftLang scripting, Smart Progression for weight and rep recommendations, and offline workout logging.
