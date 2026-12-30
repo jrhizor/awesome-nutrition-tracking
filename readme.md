@@ -23,6 +23,7 @@ Free and paid nutrition trackers.
 - [CalDesk AI](https://caldeskai.com/) - AI-powered calorie and macro tracker with photo-based food logging and a free TDEE/macro calculator.
 - [CalorieCodex](https://caloriecodex.macrocodex.app/) - Completely free, ad-free Android calorie and macro tracker with AI photo, voice, and chat logging, barcode and nutrition-label scanning, and bring-your-own-key (BYOK) AI integration.
 - [Calory](https://calory.app/) - Simple mobile app for calorie tracking.
+- [CalTrak](https://caltrak.app) - Free calorie and macro tracker for iPhone and Android with barcode scanning, recipe import and editable AI meal estimates. No account or ads.
 - [CareClinic](https://careclinic.io/nutrition-tracker/) - Mobile app for meal, nutrition, symptom, and mood tracking.
 - [Cronometer](https://cronometer.com/) - Food and activity tracker mobile app.
 - [Cronometer](https://cronometer.com/) - Mobile app for calorie and exercise tracking.
